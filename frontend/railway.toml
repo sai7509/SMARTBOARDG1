@@ -3,7 +3,7 @@ builder = "RAILPACK"
 buildCommand = "npm run build"
 
 [deploy]
-startCommand = "npx serve -s dist -l tcp://0.0.0.0:$PORT"
+startCommand = "npm run start"
 healthcheckPath = "/index.html"
 healthcheckTimeout = 100
 restartPolicyType = "ON_FAILURE"
