@@ -1,9 +1,9 @@
 [build]
-builder = "nixpacks"
+builder = "RAILPACK"
 buildCommand = "npm run build"
 
 [deploy]
-startCommand = "npx serve dist -s -l $PORT"
-healthcheckPath = "/"
+startCommand = "npx serve -s dist -l tcp://0.0.0.0:$PORT"
+healthcheckPath = "/index.html"
 healthcheckTimeout = 100
-restartPolicyType = "on_failure"
+restartPolicyType = "ON_FAILURE"
